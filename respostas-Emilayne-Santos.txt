@@ -1,0 +1,14 @@
+Aluna: Emilayne Thaissa Santos
+Matrícula: 01768760
+
+Respostas
+1- O Git init é responsável por inicializar o repositório Git, o Git clonhe vai realizar uma cópia de um repositório já existente.
+2- O comando Git Status é resposável por mostrar as altearções que foram feitas até o momento que o comando foi aplicado;
+3- O git add é realizado antes do Git commit pois ele irá preparar os arquivos antes de alguma nova alteração.
+4- O Git pull é uma função utilizada para atulizar o repositório com as altearções mais recentes, já o Git fetch baixa os commits e os arquivos remoto para om local atualizando as branchs da main sem mesclar com o merge.
+5- A branch é uma ramificação paralela de um repositório, utilizada para desenvolver funvionabilidades sem interfirir na branch principal/main.
+6- O Pull Request é responsável por sugerir e analisar alterações em um repositório git, para que posteriormente a analise as alterações sejam mescladas a branch principal.
+7- A branch de origem é onde fica as alterações realizadas no projeto, já a branch de destino é o ramo principal que irá receber essas alterações através de merge ou pull request.
+8-Não irá acontecer nada, pois como são branchs distintas não ocorrerá interferência, pois ainda irá ocorrer o Pull Request para sabaer se ambas alterações ficarão salvas.
+9- O .gitignore é um arquivo de texto localizado na raiz do projeto que terá como objetivo ignorar arquivos que não são necessários na finalização do projeto.
+10- O Readme.md é um arquivo de texto localizado na raix do projeto que tem como função ser um guia para os desenvolvedores, contendo instruções de como instalar, utilizar um software.
